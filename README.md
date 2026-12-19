@@ -22,7 +22,7 @@ work is finding what, by how much, and where the next dollar should go.
 - **Now:** measuring what AI assistants tell shoppers about a store, and how
   much of that revenue the dashboard files under Direct.
 
-Actuarial maths & Software Engineering by training. Case detail and references on request.
+Actuarial maths & software engineering by training. Case detail and references on request.
 [brianritchie.me](https://brianritchie.me) ·
 [X](https://x.com/brianritchie) ·
 [LinkedIn](https://www.linkedin.com/in/brianritchiesamuel/)
