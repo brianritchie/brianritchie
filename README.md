@@ -2,27 +2,20 @@
 
 Data analytics and growth, Sydney.
 
-For 17 years I've worked where marketing data turns into money decisions:
-in-house as a growth lead, inside consultancies as a practice builder, and
-beside leadership teams and cloud partners as an advisor, across Australia
-and Southeast Asia.
+I've spent 17 years at the point where data becomes a decision about money. Some of it is marketing data and some is operations, but the work mostly sits underneath both, in the pipelines and cloud architecture that decide whether the number can be trusted.
 
-What that has taught me is that most dashboards overstate something. My
-work is finding what, by how much, and where the next dollar should go.
+**How I tend to build**
 
-- **In-house:** Head of Growth at an agtech scale-up (220% revenue growth).
-- **Consulting:** founding partner at a technology consultancy, where I built
-  the consulting division to a $30M billings run-rate; then built and led the
-  global data analytics practice at a Google Premier Partner, with analytics
-  rebuilds for a national telco, a national broadcaster, a property
-  marketplace and a global media brand.
-- **Advisory:** founded an advisory serving enterprise clients and Google
-  Cloud partners across APAC, including a global life-sciences engagement
-  built on AlphaFold.
-- **Now:** measuring what AI assistants tell shoppers about a store, and how
-  much of that revenue the dashboard files under Direct.
+* **Attribution:** I'd rather run several methods and see where they disagree than trust one that looks confident.
+* **Monitoring:** automate the checks people stop doing by the second week.
+* **Cost:** a surprising query bill usually means a badly written query, so I start there.
+* **Consent:** map it across every system before touching any of them.
 
-Actuarial maths & software engineering by training. Case detail and references on request.
+The code behind these isn't mine to publish, so this is the method only.
+
+Currently in-house. Before that, a consulting division taken from zero to a $30M billings run-rate in 18 months, and the global data analytics practice at a Google Premier Partner.
+
+Trained in actuarial maths and software engineering, hence the error bars. Case detail and references on request.
 [brianritchie.me](https://brianritchie.me) ·
 [X](https://x.com/brianritchie) ·
 [LinkedIn](https://www.linkedin.com/in/brianritchiesamuel/)
